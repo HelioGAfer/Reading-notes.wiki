@@ -37,3 +37,46 @@ Usage:
 **TCP** is ideal for applications requiring reliable, ordered delivery, such as web browsing, email, and file transfer.
 **UDP** is favored for real-time applications like streaming media, online gaming, VoIP, and DNS, where speed is prioritized over reliability.
 
+## List and describe the ports used for the following
+
+Here's a list of commonly used ports for various protocols along with brief descriptions of each:
+
+**Telnet:**
+
+Port Number: 23 (TCP)
+Description: Telnet is a network protocol used for remote access to devices. It provides terminal emulation over a network connection, allowing users to remotely log in to servers, routers, switches, etc.
+
+**SSH (Secure Shell):**
+
+Port Number: 22 (TCP)
+Description: SSH is a secure network protocol used for secure remote access, secure file transfer, and secure tunneling. It provides encrypted communication between two networked devices.
+
+**DNS (Domain Name System):**
+
+Port Number: 53 (TCP and UDP)
+Description: DNS is a hierarchical decentralized naming system for computers, services, or other resources connected to the Internet or a private network. It translates domain names to IP addresses and vice versa.
+
+**SMTP (Simple Mail Transfer Protocol):**
+
+Port Number: 25 (TCP)
+Description: SMTP is a protocol used for sending email messages between servers. It handles the outgoing mail delivery process from a sender's mail server to a recipient's mail server.
+
+**HTTP (Hypertext Transfer Protocol):**
+
+Port Number: 80 (TCP)
+Description: HTTP is the foundation of data communication on the World Wide Web. It defines how messages are formatted and transmitted, and how web servers respond to requests from web clients.
+
+**HTTPS (Hypertext Transfer Protocol Secure):**
+
+Port Number: 443 (TCP)
+Description: HTTPS is the secure version of HTTP, encrypted with SSL/TLS. It ensures secure communication over the internet by encrypting data sent between the client and the server.
+
+**RDP (Remote Desktop Protocol):**
+
+Port Number: 3389 (TCP)
+Description: RDP is a proprietary protocol developed by Microsoft for remote access to Windows-based systems. It allows users to connect to and control a remote computer over a network connection.
+
+**Ping:**
+
+ICMP (Internet Control Message Protocol)
+Description: Ping does not use specific ports like other protocols. Instead, it uses ICMP echo requests and replies to test the reachability of a host on an Internet Protocol (IP) network. However, some firewalls may block ICMP traffic.
