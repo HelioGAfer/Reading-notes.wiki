@@ -31,3 +31,7 @@ Port forwarding achieves by creating an association called a map between a route
 Resources:
 https://learn.g2.com/port-forwarding
 https://www.nakivo.com/
+
+## Things I want to know more about
+
+I want to know not More, but MUCH MORE about routing, mainly about Network Modes so then understand its application on several situations, such as Virtual Box, performing connections with the host and its Virtual Machines.
